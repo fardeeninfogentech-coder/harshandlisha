@@ -7,7 +7,6 @@ const images = [
    "/assets/couple1.jpg",
   "/assets/couple2.jpg",
   "/assets/couple3.jpg",
-  "/assets/couple4.jpg",
   "/assets/couple5.jpg",
   "/assets/couple6.jpg",
   "/assets/couple7.jpg",
