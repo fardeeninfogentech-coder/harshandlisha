@@ -16,13 +16,13 @@ export default function LadkiEvents() {
         Wedding Events
       </h2>
 
-      <div className="bg-[url('/assets/date_frame.webp')] bg-no-repeat bg-cover bg-center flex items-center justify-center w-85 min-h-[100px] md:w-140 md:min-h-[160px]">
+      {/* <div className="bg-[url('/assets/date_frame.webp')] bg-no-repeat bg-cover bg-center flex items-center justify-center w-85 min-h-[100px] md:w-140 md:min-h-[160px]">
         <h2 className="text-[#B35800] font-cormorant-garamond text-[18px] font-semibold md:text-xl lg:text-[30px] px-4 py-2 text-center">
           Wednesday, 9th December 2026
         </h2>
-      </div>
+      </div> */}
 
-      <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
+      {/* <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
           src="/assets/arabian.webp"
           alt="Wedding Logo"
@@ -51,7 +51,7 @@ export default function LadkiEvents() {
   View Location
 </a>
      
-      </div>
+      </div> */}
 
       <div className="flex items-center w-full md:mt-16 mt-6 mb-13">
         <div className="flex-1">
