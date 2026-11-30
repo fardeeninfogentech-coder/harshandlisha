@@ -4,6 +4,13 @@ import { useState } from "react";
 
 const images = [
   "/assets/book_image.webp",
+   "/assets/couple1.jpg",
+  "/assets/couple2.jpg",
+  "/assets/couple3.jpg",
+  "/assets/couple4.jpg",
+  "/assets/couple5.jpg",
+  "/assets/couple6.jpg",
+  "/assets/couple7.jpg",
   "/assets/couple8.jpg",
   "/assets/couple9.jpg",
   "/assets/couple10.jpg",
@@ -13,12 +20,7 @@ const images = [
   "/assets/couple14.jpg",
   "/assets/couple15.jpg",
   "/assets/couple16.jpg",
-  // "/assets/couple17.jpg",
-  "/assets/couple18.jpg",
-  "/assets/couple19.jpg",
-  "/assets/couple20.jpg",
-  "/assets/couple21.jpg",
-  "/assets/couple22.jpg",
+
 ];
 
 const N = images.length;
@@ -70,7 +72,7 @@ export default function PhotoGallery() {
       className="w-full scroll-mt-6 overflow-x-clip"
     >
       {/* Heading */}
-      <div className="flex flex-col justify-center mt-0 lg:mt-20 items-center">
+      <div className="flex flex-col justify-center mt-20 lg:mt-40 items-center">
         <p className="md:text-2xl text-[16px] text-[#BC610A] font-cormorant-garamond">
           Our Little Album
         </p>

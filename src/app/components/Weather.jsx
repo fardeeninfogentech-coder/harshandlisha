@@ -1,20 +1,7 @@
 "use client";
 
 
-const requestNames = ["Sahdev Dhanuka",
-"Anita Arjun Dhanuka",
-"Reena Ramesh Dhanuka",
-"Poonam Mahesh Dhanuka",
-"Veena Hanuman Dhanuka",
-"Rajkumari Bhikham Dhanuka",
-"Priyanka Rajesh Dhanuka",
-"Priyanka Ankur Dhanuka",
-"Kanchan Anuj Dhanuka",
-"Disha Kunal Dhanuka",
-"Shinjini Jivitesh Dhanuka",
-"Manish",
-"Jeevansh, Jeevankush",
-"Yug Dhanuka"];
+const requestNames = ["Mamodiya Family", "7791936222"];
 
 
 
@@ -31,15 +18,15 @@ export default function Weather() {
         className="w-full max-w-xl rounded-3xl bg-gradient-to-br from-[#8c1212] to-[#5c0505]
         border border-[#a8641a]/60 px-6 py-10 text-center shadow-[0_20px_50px_rgba(0,0,0,0.25)]"
       >
-        <p className="text-[11px] tracking-[0.3em] uppercase text-[#d4a63c]">
-          Sharing the joy
+        <p className="text-[22px] font-bold tracking-[0.3em] uppercase text-[#d4a63c]">
+         RSVP
         </p>
 
-        <div className="mt-4 space-y-2">
+        <div className="mt-4 space-y-1">
           {requestNames.map((name) => (
             <p
               key={name}
-              className="text-[15px] md:text-2xl text-[#f6e6dc] font-serif"
+              className="text-[18px] md:text-2xl text-[#f6e6dc] font-serif"
             >
               {name}
             </p>

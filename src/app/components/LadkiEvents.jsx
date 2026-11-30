@@ -2,12 +2,12 @@
 
 export default function LadkiEvents() {
   return (
-     <div
+    <div
       id="itinerary"
       className="flex scroll-mt-6 flex-col justify-center mt-20 lg:mt-40 items-center"
     >
       <p className="md:text-2xl text-[16px] text-[#B35800] font-cormorant-garamond">
-        Two days of celebration
+        Three days of celebration
       </p>
       <h2
         className="text-[#B35800] font-cormorant-garamond text-center
@@ -16,47 +16,41 @@ export default function LadkiEvents() {
         Wedding Events
       </h2>
 
-    
       <div className="bg-[url('/assets/date_frame.webp')] bg-no-repeat bg-cover bg-center flex items-center justify-center w-85 min-h-[100px] md:w-140 md:min-h-[160px]">
         <h2 className="text-[#B35800] font-cormorant-garamond text-[18px] font-semibold md:text-xl lg:text-[30px] px-4 py-2 text-center">
-          Friday, 11th December 2026
+          Wednesday, 9th December 2026
         </h2>
       </div>
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
-          src="/assets/haldi_event.webp"
+          src="/assets/arabian.webp"
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
-        <h2 className="text-[#B35800] font-cormorant-garamond text-[28px] md:text-2xl lg:text-[50px] mt-4">
-          A Splash of Sunshine (Haldi)
+        <h2 className="text-[#B35800] font-cormorant-garamond text-[30px] md:text-2xl lg:text-[50px] mt-4">
+          The Arabian Night
         </h2>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          11:30 am onwards
+          8:00 pm onwards
         </p>
 
-        <p className="text-[#B35800]  font-cormorant-garamond text-sm md:text-base ">
-          Location:- Open close & Mandapam
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+          <b>Location:-</b> The Boss, 10th Floor, The Grand Walk Tank Rd.,
+          Jaipur
         </p>
-      </div>
-
-      <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
-        <img
-          src="/assets/sangeet_event.webp"
-          alt="Wedding Logo"
-          className="w-[250px] sm:w-[220px] md:w-[280px]"
-        />
-        <h2 className="text-[#B35800] font-cormorant-garamond text-[28px] md:text-2xl lg:text-[50px] mt-4">
-          A Symphony of Love (Sangeet)
-        </h2>
-        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          7:00 pm onwards
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+          <b>Dress Code:-</b> Royal Mughal/ Regal Glam/ Velvet
         </p>
-
-        <p className="text-[#B35800]  font-cormorant-garamond text-sm md:text-base ">
-          Location:- Regalia
-        </p>
+          <a
+  href="https://maps.app.goo.gl/VyNLwuYwLGpzKXab8"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base underline"
+>
+  View Location
+</a>
+     
       </div>
 
       <div className="flex items-center w-full md:mt-16 mt-6 mb-13">
@@ -73,30 +67,75 @@ export default function LadkiEvents() {
         </div>
       </div>
 
-
-
       <div className="bg-[url('/assets/date_frame.webp')] bg-no-repeat bg-cover bg-center flex items-center justify-center w-85 min-h-[100px] md:w-140 md:min-h-[160px]">
         <h2 className="text-[#B35800] font-cormorant-garamond text-[18px] font-semibold md:text-xl lg:text-[30px] px-4 py-2 text-center">
-          Saturday, 12th December 2026
+          Thursday, 10th December 2026
         </h2>
       </div>
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
         <img
-          src="/assets/varmala.webp"
+          src="/assets/haldi_event.webp"
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
-        <h2 className="text-[#B35800] font-cormorant-garamond text-[28px] md:text-2xl lg:text-[50px] mt-4">
-          Varmala
+        <h2 className="text-[#B35800] font-cormorant-garamond text-[30px] md:text-2xl lg:text-[50px] mt-4">
+          Sun - Kissed Haldi
         </h2>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          4:30 pm onwards
+          10:00 am onwards <br /> Followed by Lunch
         </p>
 
-        <p className="text-[#B35800]  font-cormorant-garamond text-sm md:text-base ">
-          Location:- Sun Deck
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+          <b>Location:-</b>Rangmaya Resort, Bagru, Jaipur
         </p>
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+          <b>Dress Code:-</b> Pastels
+        </p>
+      </div>
+
+
+
+ <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
+        <img
+          src="/assets/sangeet_event.webp"
+          alt="Wedding Logo"
+          className="w-[250px] sm:w-[220px] md:w-[280px]"
+        />
+        <h2 className="text-[#B35800] font-cormorant-garamond text-[30px] md:text-2xl lg:text-[50px] mt-4">
+          Starry Sangeet
+        </h2>
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
+         7:00 pm onwards <br/> Followed by Dinner
+        </p>
+
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+          <b>Location:-</b> Ragmaya Resort, Bagru
+        </p>
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+          <b>Dress Code:-</b> Glitz and Glamour
+        </p>
+      </div>
+
+
+      <div className="flex items-center w-full md:mt-16 mt-6 mb-13">
+        <div className="flex-1">
+          <div className="border-t-2 border-[#B35800]" />
+          <div className="border-t border-[#B35800] mt-1" />
+        </div>
+
+        <span className="mx-4 text-[#B35800] text-lg">✦</span>
+
+        <div className="flex-1">
+          <div className="border-t-2 border-[#B35800]" />
+          <div className="border-t border-[#B35800] mt-1" />
+        </div>
+      </div>
+
+      <div className="bg-[url('/assets/date_frame.webp')] bg-no-repeat bg-cover bg-center flex items-center justify-center w-85 min-h-[100px] md:w-140 md:min-h-[160px]">
+        <h2 className="text-[#B35800] font-cormorant-garamond text-[18px] font-semibold md:text-xl lg:text-[30px] px-4 py-2 text-center">
+          Friday, 11th December 2026
+        </h2>
       </div>
 
       <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 py-6 md:mt-20 mt-6">
@@ -105,15 +144,15 @@ export default function LadkiEvents() {
           alt="Wedding Logo"
           className="w-[250px] sm:w-[220px] md:w-[280px]"
         />
-        <h2 className="text-[#B35800] font-cormorant-garamond text-[28px] md:text-2xl lg:text-[50px] mt-4">
-          Phere Reception
+        <h2 className="text-[#B35800] font-cormorant-garamond text-[30px] md:text-2xl lg:text-[50px] mt-4">
+          Wedding
         </h2>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
-          6:01 pm onwards
+       <b>Wedding Ceremony:-</b> 8:00 pm onwards <br /> Followed by Dinner
         </p>
 
-        <p className="text-[#B35800]  font-cormorant-garamond text-sm md:text-base ">
-          Location:- Utsav
+        <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
+         <b>Location:-</b> Rangmaya Resort, Bagru
         </p>
       </div>
     </div>

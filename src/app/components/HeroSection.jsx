@@ -62,7 +62,7 @@ export default function HeroSection() {
         {/* ================= WEDDING LOGO ================= */}
         <div className="mt-8 flex flex-col items-center text-center md:mt-10">
           <img
-            src="/assets/logo.png"
+            src="/assets/logo.webp"
             alt="Wedding Logo"
             className="w-[240px] sm:w-[220px] md:w-[280px]"
           />
