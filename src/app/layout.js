@@ -18,7 +18,7 @@ export const metadata= {
 
   openGraph: {
     title: "Harsh & Lisha",
-    description: "Join as they begin their forever. 9, 10 & 11 December, 2026",
+    description: "Join as they begin their forever. 10 & 11 December, 2026",
     url: "https://harshandlisha.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -36,7 +36,7 @@ export const metadata= {
   twitter: {
     card: "summary_large_image",
     title: "Harsh & Lisha",
-    description: "Join as they begin their forever. 9, 10 & 11  November, 2026",
+    description: "Join as they begin their forever. 10 & 11  November, 2026",
     images: ["/og.jpg"],
   },
 
