@@ -36,7 +36,7 @@ export default function Events() {
         </p>
 
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
-          <b>Location:-</b> The Boss, 10th Floor, The Grand Walk Tank Rd.,
+          <b>Location:-</b> The Boss, 10th Floor, The Grand Walk Tonk Rod,
           Jaipur
         </p>
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base ">
