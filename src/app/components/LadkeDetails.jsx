@@ -3,7 +3,7 @@ import { useState } from "react";
 import ScratchText from "../components/ScratchText";
 import MarriageCountdown from "../components/MarriageCountdown";
 import Events from "../components/Events";
-// import Wardrobe from "../components/Wardrobe";
+import Wardrobe from "../components/Wardrobe";
 import PhotoGallery from "../components/PhotoGallery";
 import Venue from "../components/Venues";
 import Weather from "../components/Weather";
@@ -25,7 +25,7 @@ export default function LadkeDetails() {
           (GrandSon of Smt. Bhori Devi & Shri Radha Mohan Mamodiya)
         </p>
         <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-          (S/o Mrs. Anuradha Khandelwal & Mr. Shyamlal Khandelwal)
+          (S/o Mrs. Anuradha Khandelwal & Mr. Shyamlal Gupta)
         </p>
 
         <h2 className="text-[#B35800] great-vibes-regular text-center text-[38px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
@@ -54,7 +54,7 @@ export default function LadkeDetails() {
         )}
 
         <Events />
-        {/* <Wardrobe /> */}
+        <Wardrobe />
         <PhotoGallery />
         <Weather />
         <Venue />

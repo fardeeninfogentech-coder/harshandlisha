@@ -144,6 +144,10 @@ export default function Events() {
         <h2 className="text-[#B35800] font-cormorant-garamond text-[30px] md:text-2xl lg:text-[50px] mt-4">
           Wedding
         </h2>
+         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
+          <b>Mayra & Chaak:-</b> 10:00 am onwards
+        </p> 
+
         <p className="text-[#B35800]  font-cormorant-garamond text-[16px] md:text-base">
           <b>Wedding Ceremony:-</b> 8:00 pm onwards <br /> Followed by Dinner
         </p>

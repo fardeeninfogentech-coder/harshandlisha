@@ -3,7 +3,7 @@ import { useState } from "react";
 import ScratchText from "../components/ScratchText";
 import MarriageCountdown from "../components/MarriageCountdown";
 import LadkiEvents from "../components/LadkiEvents";
-// import Wardrobe from "../components/Wardrobe";
+import Wardrobe from "../components/Wardrobe";
 import PhotoGallery from "../components/PhotoGallery";
 import Venue from "../components/Venues";
 import LadkiWeather from "../components/LadkiWeather";
@@ -45,7 +45,7 @@ export default function LadkiDetails() {
           (GrandSon of Smt. Bhori Devi & Shri Radha Mohan Mamodiya)
         </p>
         <p className="text-[#B35800] font-cormorant-garamond lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-          (S/o Mrs. Anuradha Khandelwal & Mr. Shyamlal Khandelwal)
+          (S/o Mrs. Anuradha Khandelwal & Mr. Shyamlal Gupta)
         </p>
 
         <ScratchText onReveal={() => setRevealed(true)} />
@@ -57,7 +57,7 @@ export default function LadkiDetails() {
         )}
 
         <LadkiEvents />
-        {/* <Wardrobe /> */}
+        <Wardrobe />
         <PhotoGallery />
         <LadkiWeather />
         <Venue />
