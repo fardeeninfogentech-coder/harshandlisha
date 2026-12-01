@@ -7,7 +7,7 @@ import { createPortal } from "react-dom";
 const cover = "/assets/door.png";
 
 const images = [
-  
+    "/assets/wardrobe1.webp",
   "/assets/wardrobe2.webp",
   "/assets/wardrobe3.webp",
   "/assets/wardrobe4.webp",
